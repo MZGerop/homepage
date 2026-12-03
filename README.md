@@ -1,3 +1,11 @@
+# TFT Field Guide — Set 19
+
+## Patch 19.1 launch update — 3 December 2026
+
+The current [homepage](https://mzgerop.github.io/homepage/) presents three curated routes (Hyperpop, Choreographer and Trickshot Vayne), selected carries and tanks with item builds, eight current augment suggestions, seven artifacts with holders, and late-game additions. Early ranked data and guide variants are labeled with sources; these are not live rankings. The old trait and advanced guides are retained as Set 18 archives, not yet migrated. Existing browser storage is unchanged.
+
+---
+
 # TFT Field Guide — Set 18
 
 
